@@ -1,3 +1,6 @@
+!!! warning "This page is outdated"
+    The Maker Universe has a new site: [wiki.makeruniverse.de](https://wiki.makeruniverse.de/)
+
 # Welcome to the HPI Maker Universe
 
 <iframe style="width: 100%; aspect-ratio: 16/9;" src="https://www.youtube.com/embed/fNnn5ffy3VQ?si=VLjfPeU7Q5ZKBqJY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -42,9 +45,9 @@ You can find us on the ground floor of Building K at the Hasso Plattner Institut
 ### Access & Usage
 - **Opening Hours**: All studios are open from 9:30 to 19:30. You’re welcome to come in, explore, and build.
 - **Tool Access**: Before using any tools or machines, please watch the tutorial videos, agree to the terms of usage, and confirm your understanding of safety rules on the tablet next to each machine. 
-- **Fabman**: If you want to operate safety-critical machines (like the laser cutter or soldering station), you are required to create a Fabman account and watch the corresponding tutorial videos. This is a one-time process that ensures you understand how to use the equipment safely and effectively. (Checkout the [Hardware Studio](./studios/hardware-studio.md) page for more details.)
+- **Fabman**: If you want to operate safety-critical machines (like the laser cutter or soldering station), you are required to create a Fabman account and watch the corresponding tutorial videos. This is a one-time process that ensures you understand how to use the equipment safely and effectively. (See the [Fabman & Trainings](./studios/hardware-studio.md) page for details.)
 
-### [Workshops](./workshops/workshops.md): Join, Show Up, Give Back
+### Workshops: Join, Show Up, Give Back
 - **Registration Opens One Week Before**: All workshops are announced in the #maker-community channel on Slack. Sign-ups open exactly one week before each workshop.
 - **Can’t Make It? Please Cancel**: If you are on the list but cannot attend, it’s highly important that you cancel your spot via Confluence. If you don’t, no one from the waiting list can join—which is not only bad for us, but especially unfair to fellow students.
 - **Feedback Is Required**: After each workshop, we ask one simple feedback question. It’s quick, but crucial. Think of it as your participation fee—your feedback helps us keep improving!

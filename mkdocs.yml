@@ -1,8 +1,11 @@
 site_name: Maker Universe
 repo_url: "https://github.com/makeruniverse/docs"
 edit_uri: edit/main/docs/
+draft_docs: |
+  archive/
 theme:
   name: material
+  custom_dir: overrides
   logo: ./mediaassets/logo_white.png
   favicon: ./mediaassets/favicon.ico
   features:
@@ -80,11 +83,12 @@ copyright:
 extra_css:
   - ./mediaassets/style.css
 
+extra_javascript:
+  - ./mediaassets/training.js
+
 plugins:
   - search
   - glightbox
-  - blog:
-      blog_dir: "./blog/"
   - offline
   - mkdocs-video:
       is_video: True
@@ -107,10 +111,4 @@ markdown_extensions:
 
 nav:
   - Home: ./index.md
-  - Hardware Studio: ./studios/hardware-studio.md
-  - Media Studio: ./studios/media-studio.md
-  - Project Studio: ./studios/project-studio.md
-  - UX Studio: ./studios/ux-studio.md
-  - Workshops: ./workshops/workshops.md
-  - Team: ./team/team.md
-  - Archive: ./workshops/previous-workshops.md
+  - Fabman & Trainings: ./studios/hardware-studio.md
