@@ -1,6 +1,9 @@
+!!! warning "This page is outdated"
+    The Maker Universe has a new site: [wiki.makeruniverse.de](https://wiki.makeruniverse.de/)
+
 A Media Studio to generate media content
 
-![Media Studio](../mediaassets/thumbnails/media-studio.jpg)
+![Media Studio](../../mediaassets/thumbnails/media-studio.jpg)
 
 ## AI Applications
 
@@ -8,7 +11,7 @@ A Media Studio to generate media content
 
 #### Stable Diffusion
 
-[Stable Diffusion Basics & Advanced Prompting PDF](../mediaassets/PDF/Stable Diffusion Basics & Advanced Prompting_05-large.pdf)
+[Stable Diffusion Basics & Advanced Prompting PDF](../../mediaassets/PDF/Stable Diffusion Basics & Advanced Prompting_05-large.pdf)
 
 #### FLUX
 
@@ -89,7 +92,7 @@ The Wireless GO II [(Link to product page)](https://rode.com/en/user-guides/wire
     To switch on, press and hold the power button of the receiver and the required transmitter (one or both) for three seconds. Tthe transmitters will pair automatically with the receiver. If the transmitters cannot establish a connection to the receiver, the blue "∞" button on the transmitters lights up. To pair the transmitter with the receiver again,press the '∞' button on the receiver for three seconds. After this, switch the transmitter on again using the power button.<br />
     To disconnect a transmitter from the receiver, select the transmitter to be disconnected using the pairing or channel button and hold this button for three seconds.
 
-    ![RØDE Wireless GO II Receiver](../mediaassets/tools/rode_receiver.png){: style="width:75%;"} <br />
+    ![RØDE Wireless GO II Receiver](../../mediaassets/tools/rode_receiver.png){: style="width:75%;"} <br />
 
     <b>Receiver:</b>
 
@@ -101,7 +104,7 @@ The Wireless GO II [(Link to product page)](https://rode.com/en/user-guides/wire
     <b>6</b> Pair Button / Channel Selection <br />
     <b>7</b> Merged / Split Mode Selector <br /><br />
 
-    ![RØDE Wireless GO II Transmitter](../mediaassets/tools/rode_transmitter.png){: style="width:75%;"} <br />
+    ![RØDE Wireless GO II Transmitter](../../mediaassets/tools/rode_transmitter.png){: style="width:75%;"} <br />
 
     <b>Transmitter:</b>
 
@@ -115,6 +118,6 @@ The Wireless GO II [(Link to product page)](https://rode.com/en/user-guides/wire
     You can decide whether you want to record in "Merged" or "Split" mode. In "Split" mode, both channels are recorded as separate audio tracks. You can tell that "Split" mode is switched on by the presence of two output levels. The individual audio tracks can be edited in post-production.<br />
     Split mode is particularly suitable for interviews with two people, as each audio track is recorded separately and can be edited. In "Merged" mode, the receiver combines the recordings into one audio track. To use the different modes, press the two buttons on the receiver simultaneously.
 
-    ![RØDE Wireless GO II Merge-Split](../mediaassets/tools/rode_merge-split.png){: style="width:75%;"} <br /><br />
+    ![RØDE Wireless GO II Merge-Split](../../mediaassets/tools/rode_merge-split.png){: style="width:75%;"} <br /><br />
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/F-Iny4IdEeI?si=RQ9tP3fXkRnIlnK_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

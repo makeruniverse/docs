@@ -14,9 +14,9 @@
 
 ### 3D Modeling with Bambu Slicer
 
-[David](../team/team.md/#david-bizer) will introduce you to the modeling features hidden inside [Bambu](../studios/hardware-studio.md/#bambu-x1) Studio. You will learn how to merge and subtract shapes and use SVG files to create complex designs without ever opening a CAD program.
+[David](../team/team.md/#david-bizer) will introduce you to the modeling features hidden inside [Bambu](../../studios/hardware-studio.md/#bambu-x1) Studio. You will learn how to merge and subtract shapes and use SVG files to create complex designs without ever opening a CAD program.
 
-- Location: [Media Studio](../studios/media-studio.md) & [Hardware Studio](../studios/hardware-studio.md)
+- Location: [Media Studio](../studios/media-studio.md) & [Hardware Studio](../../studios/hardware-studio.md)
 - Date: 30th October (3:30 – 5:00 PM)
 - Participants: 6
 - Registration via [Maker Community](https://hpi-makeruniverse.slack.com/archives/C05FW22LVSR)
@@ -25,7 +25,7 @@
 
 In this overview, [David](../team/team.md/#david-bizer) shows 3d scanning solutions that are available at the Maker Universe, how to use them, and explain which solution is best for which task.
 
-- Location: [Hardware Studio](../studios/hardware-studio.md)
+- Location: [Hardware Studio](../../studios/hardware-studio.md)
 - 8th January (3:00 – 4:00 PM)
 - Participants: 10
 - Registration via [Maker Community](https://hpi-makeruniverse.slack.com/archives/C05FW22LVSR)
@@ -56,7 +56,7 @@ Projects that apply this tool:
 
 [Nikita](../team/team.md/#nikita-shishelyakin) will guide you in applying AI to existing robot arms and developing your own use case for them.
 
-- Location: [Hardware Studio](../studios/hardware-studio.md) & [Project Studio](../studios/project-studio.md)
+- Location: [Hardware Studio](../../studios/hardware-studio.md) & [Project Studio](../studios/project-studio.md)
 - Date: 27th January (2:00 – 6:00 PM)
 - Participants: 4
 - Registration via [Maker Community](https://hpi-makeruniverse.slack.com/archives/C05FW22LVSR)
@@ -86,7 +86,7 @@ Projects that appyl this tool:
 
 [Alex](../team/team.md/#alexander-kutschera) will guide you in expanding your Smart Plant Device with a climate sensor. It measures temperature, humidity, and air pressure. You'll also explore what kind of environmental conditions plants need to thrive and how you can monitor them. The workshop is open to all first-year students who have already developed a Smart Plant Device.
 
-- Location: [Hardware Studio](../studios/hardware-studio.md)
+- Location: [Hardware Studio](../../studios/hardware-studio.md)
 - Dates: 
 	- 10th December (3:00 – 6:00 PM)
 	- 21st January (3:00 – 6:00 PM)
@@ -108,7 +108,7 @@ Projects that appyl this tool:
 
 In this beginner-friendly workshop, [Nicolai](../team/team.md/#nicolai-hertle) teaches you how to turn simple ideas into real objects using accessible online design tools and the laser cutter at the Maker Universe. We will design and make personalized keychains and custom boxes.
 
-- Location: [Media Studio](../studios/media-studio.md) & [Hardware Studio](../studios/hardware-studio.md)
+- Location: [Media Studio](../studios/media-studio.md) & [Hardware Studio](../../studios/hardware-studio.md)
 - Dates:
 	- 9th December (3:00 – 7:30 PM)
 	- 3rd February (3:00 – 7:30 PM)
@@ -137,7 +137,7 @@ In this beginner-friendly workshop, [Nicolai](../team/team.md/#nicolai-hertle) t
 
 [Nicolai](../team/team.md/#nicolai-hertle) is offering a Prototyping Tour through the HPI Maker Universe.  We will be showcasing the Hardware and Media Studio, giving you a hands-on look at what’s possible with our tools and machines. These tours are a fantastic opportunity to learn about the wide variety of prototypes.
 
-- Location: [Hardware Studio](../studios/hardware-studio.md) & [Media Studio](../studios/media-studio.md)
+- Location: [Hardware Studio](../../studios/hardware-studio.md) & [Media Studio](../studios/media-studio.md)
 - Date: 21st October (3:00 – 4:00 PM)
 - Participants: 10
 - Registration via [Maker Community](https://hpi-makeruniverse.slack.com/archives/C05FW22LVSR)
@@ -155,7 +155,7 @@ In this beginner-friendly workshop, [Nicolai](../team/team.md/#nicolai-hertle) t
 
 During this workshop, [David](../team/team.md/#david-bizer) will show you how to create your own graphics using Shaper Trace or vector drawing tools. You will then print them on tote bags. Materials are provided.
 
-- Location: [Hardware Studio](../studios/hardware-studio.md)
+- Location: [Hardware Studio](../../studios/hardware-studio.md)
 - Date: 11th December (4:00 – 5:30 PM)
 - Participants: 8
 - Registration via [Maker Community](https://hpi-makeruniverse.slack.com/archives/C05FW22LVSR)
@@ -173,7 +173,7 @@ In collaboration with the Barberini Museum in Potsdam, [David](../team/team.md/#
 
 [Alex](../team/team.md/#alexander-kutschera) will show you how to expand your Smart Plant Device with a water pump system. You'll learn how to trigger watering automatically when the soil gets dry. We’ll discuss different types of pumps and dive into how different moisture sensors work. The session is open to all first-year students who have already developed a Smart Plant Device.
 
-- Location: [Hardware Studio](../studios/hardware-studio.md)
+- Location: [Hardware Studio](../../studios/hardware-studio.md)
 - Dates:
 	- 19th November (3:00 – 6:00 PM)
 	- 14th January (3:00 – 6:00 PM)

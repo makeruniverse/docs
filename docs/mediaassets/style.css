@@ -107,3 +107,22 @@ img {
     max-width: 560px !important;
     height: auto;
 }
+
+.md-typeset .button {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: #11639f;
+  color: white !important;
+  cursor: pointer;
+}
+
+.md-typeset .button.btn-disabled {
+  background-color: rgb(82, 139, 179);
+  cursor: not-allowed;
+}
+
+.training-status {
+  font-style: italic;
+}
